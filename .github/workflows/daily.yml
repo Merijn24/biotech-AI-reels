@@ -1,1 +1,37 @@
+name: Dagelijkse Biotech & AI Update
 
+on:
+  schedule:
+    - cron: '0 8 * * *'   # Elke dag om 08:00 UTC (~09:00 NL)
+  workflow_dispatch:       # Zorgt dat je hem ook handmatig met één klik kunt testen!
+
+permissions:
+  contents: write          # Nodig zodat de Action updates.json mag opslaan
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
+
+      - name: Python installeren
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Gemini SDK installeren
+        run: pip install google-genai
+
+      - name: Nieuwe update genereren
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python generate_update.py
+
+      - name: Opslaan en pushen naar GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add updates.json
+          git commit -m "Dagelijkse update toegevoegd" || echo "Geen wijzigingen"
+          git push
