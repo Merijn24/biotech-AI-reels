@@ -1,1 +1,15 @@
-
+[
+  {
+    "id": "init-1",
+    "date": "2026-12-25",
+    "tag": "AI & Biotech",
+    "title": "Welkom bij de dagelijkse Biotech, AI & Beleggen Reels",
+    "slides": [
+      { "type": "hook", "heading": "Het kernprobleem", "text": "Elke ochtend verschijnt hier automatisch een nieuw niche-onderwerp." },
+      { "type": "mechanism", "heading": "Onderliggend mechanisme", "text": "Aangedreven door GitHub Actions en de Gemini API." },
+      { "type": "example", "heading": "Concreet voorbeeld", "text": "Van molecular glues tot in silico trials en LNP-delivery." },
+      { "type": "impact", "heading": "Marktimpact", "text": "Direct bruikbaar om waardeketen en concurrentievoordeel te spotten." },
+      { "type": "risk", "heading": "Kernrisico", "text": "Blijf altijd je eigen onderzoek doen voordat je belegt." }
+    ]
+  }
+]
