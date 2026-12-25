@@ -1,15 +1,68 @@
 [
   {
+    "id": "reel-2026-12-25",
+    "date": "2026-12-25",
+    "tag": "Spatial Transcriptomics",
+    "title": "AI ontcijfert de 3D-cellulaire tumorarchitectie",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Traditionele biopten vermalen tumoren tot een biologische 'smoothie', waardoor cruciale ruimtelijke context en cel-tot-cel interacties verloren gaan. Hierdoor missen oncologen waarom immuuncellen wel op de drempel staan, maar de tumor niet kunnen binnendringen."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Geavanceerde generative AI combineert spatial transcriptomics met high-resolution imaging om weefselplakjes digitaal te reconstrueren in driedimensionale 'google maps' van cellen. Deep learning modellen voorspellen zo de precieze genexpressie per individuele cel op zijn exacte locatie."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Bedrijven zoals 10x Genomics en NanoString integreren nu AI-algoritmen in hun sequencingsplatforms om tumormicro-omgevingen in real-time te mappen. Farmagiganten gebruiken deze 3D-data in licentiedeals ter waarde van honderden miljoenen om immuuntherapieselectie te optimaliseren."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "De markt voor spatial biology explodeert, met toegenomen waarderingen voor platformbedrijven die farmaceutische R&D versnellen. Beleggers die vroeg instappen in AI-gedreven diagnostiek profiteren van hogere klinische trial-succesquotes en gerichte oncologie-doorbraken."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "De enorme datavolumes per weefselscan zorgen voor gigantische computationele bottlenecks en vatbaarheid voor AI-hallucinaties in celinteracties. Daarnaast is de klinische adoptie traag door strenge FDA-validatie-eisen voor complex ruimtelijk weefselbewijs."
+      }
+    ]
+  },
+  {
     "id": "init-1",
     "date": "2026-12-25",
     "tag": "AI & Biotech",
     "title": "Welkom bij de dagelijkse Biotech, AI & Beleggen Reels",
     "slides": [
-      { "type": "hook", "heading": "Het kernprobleem", "text": "Elke ochtend verschijnt hier automatisch een nieuw niche-onderwerp." },
-      { "type": "mechanism", "heading": "Onderliggend mechanisme", "text": "Aangedreven door GitHub Actions en de Gemini API." },
-      { "type": "example", "heading": "Concreet voorbeeld", "text": "Van molecular glues tot in silico trials en LNP-delivery." },
-      { "type": "impact", "heading": "Marktimpact", "text": "Direct bruikbaar om waardeketen en concurrentievoordeel te spotten." },
-      { "type": "risk", "heading": "Kernrisico", "text": "Blijf altijd je eigen onderzoek doen voordat je belegt." }
+      {
+        "type": "hook",
+        "heading": "Het kernprobleem",
+        "text": "Elke ochtend verschijnt hier automatisch een nieuw niche-onderwerp."
+      },
+      {
+        "type": "mechanism",
+        "heading": "Onderliggend mechanisme",
+        "text": "Aangedreven door GitHub Actions en de Gemini API."
+      },
+      {
+        "type": "example",
+        "heading": "Concreet voorbeeld",
+        "text": "Van molecular glues tot in silico trials en LNP-delivery."
+      },
+      {
+        "type": "impact",
+        "heading": "Marktimpact",
+        "text": "Direct bruikbaar om waardeketen en concurrentievoordeel te spotten."
+      },
+      {
+        "type": "risk",
+        "heading": "Kernrisico",
+        "text": "Blijf altijd je eigen onderzoek doen voordat je belegt."
+      }
     ]
   }
 ]
