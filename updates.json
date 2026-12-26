@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2026-12-26",
+    "date": "2026-12-26",
+    "tag": "Epigenomische AI",
+    "title": "AI programmeert celouderdom terug via epigenomische clocks",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Chronologische veroudering drijft de grootste wereldwijde zorgkosten, maar traditionele medicijnen behandelen slechts losse symptomen in plaats van de cellulaire hoofdoorzaak. Biotechnologen worstelen al jaren met het veilig resetten van het epigenoom zonder pluripotente kankerrisico's te activeren."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Geavanceerde generative AI-modellen analyseren millions of single-cell methyleringstrajecten om synthetische transcriptiefactor-cocktails te ontwerpen. Deze AI stuurt gerichte epigenomische 'reboots' aan die celweefsel verjongen naar een gezondere biologische staat met behoud van celidentiteit."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Longevity-pionier Retro Biosciences en AI-unicorn Altos Labs gebruiken transformer-architecturen om specifieke Yamanaka-factoren te optimaliseren voor veilige in vivo-reprogrammering. Recente preklinische doorbraken tonen aan dat optisch zenuwweefsel in muizen zijn visuele functie volledig terugkreeg."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit ontgrendelt een totaal nieuwe vermogensklasse binnen de farmaceutische industrie: 'reversibele ouderdomstherapieën' in plaats van levenslange onderhoudsmedicatie. Beleggers zien waarderingen verschuiven naar biotechbedrijven met propriëtaire AI-platformen die biologische leeftijd verlagen als meetbaar eindpunt voor FDA-goedkeuring."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Het grootste gevaar blijft 'oncogene drift', waarbij gedeeltelijk gereset epigentisch weefsel ontspoort in ongecontroleerde celdeling en tumorgroei. Bovendien creëert de ongereguleerde markt voor longevity-interventies enorme reputatierisico's en strenge toekomstige regelgeving."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-25",
     "date": "2026-12-25",
     "tag": "Spatial Transcriptomics",
