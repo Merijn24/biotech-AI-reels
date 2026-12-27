@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2026-12-27",
+    "date": "2026-12-27",
+    "tag": "Neuromorfe Biotech",
+    "title": "AI-gestuurde organoïde-computernetwerken",
+    "slides": [
+      {
+        "heading": "1. Het kernprobleem",
+        "type": "hook",
+        "text": "Traditionele siliciumchips verbruiken te veel energie voor complexe biologische simulaties. Wetenschappers zoeken naar manieren om levend hersenweefsel direct te koppelen aan computerarchitecturen voor ongekende rekenkracht."
+      },
+      {
+        "heading": "2. Het mechanisme",
+        "type": "mechanism",
+        "text": "Neuromorfe AI-algoritmen sturen elektrische signalen door gekweekte neurale organoïden op multielectrode arrays. Hierdoor leert en berekent het systeem via biologische synaptische plasticiteit in plaats van binaire transistors."
+      },
+      {
+        "heading": "3. Concreet voorbeeld",
+        "type": "example",
+        "text": "Startup Cortical Labs gebruikt deze 'DishBrain'-technologie om levende neuronen te trainen in het oplossen van taken, wat de weg vrijmaakt voor hybride biocomputing platformen."
+      },
+      {
+        "heading": "4. Marktimpact",
+        "type": "impact",
+        "text": "Dit opent een compleet nieuwe markt in 'Wetware as a Service' (WaaS) en bio-chips. Vroege biotech-investeerders in neuro-hardware kunnen exponentiële waardestijgingen verwachten naarmate datacenters energie-efficiënter moeten."
+      },
+      {
+        "heading": "5. Het risico",
+        "type": "risk",
+        "text": "De ethische implicaties van bewuste biologische rekeneenheden zijn enorm en kunnen leiden tot strenge regulering. Bovendien is het in stand houden van levend weefsel in een chipomgeving operationeel uiterst fragiel."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-26",
     "date": "2026-12-26",
     "tag": "Epigenomische AI",
