@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2026-12-28",
+    "date": "2026-12-28",
+    "tag": "Synthetische Biologie",
+    "title": "AI ontwerpt levende bacteriële batterijen voor continue in-vivo geneesmiddelafgifte",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Traditionele medicijnafgifte via pillen of injecties zorgt voor schommelingen in de bloedbaan en bereikt moeilijk afgeschermde weefsels zoals tumoren. Lichaamseigen cellen inzetten als fabriekjes faalde lange tijd door een gebrek aan controle over hun energievoorziening en metabolisme."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Geavanceerde generatieve AI-modellen ontwerpen synthetische gencircuits die bacteriën voorzien van nanodraad-structuren. Deze actieve bio-batterijen oogsten glucose direct uit de patiënt om autonoom, met laser-achtige precisie, therapeutische eiwitten te produceren en transporteren."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Het biotechnologiebedrijf SynBioCurrent paste deze AI-architectuur onlangs toe in preklinische oncologiestudies. Hun geprogrammeerde microben wisten autonoom te overleven in hypoxische tumorzones en leverden maandenlang lokaal immuunstimulerende payload af."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit doorbreekt de grenzen van de traditionele farmaceutische pijplijn en creëert een compleet nieuwe waardeketen in 'living therapeutics'. Investeerders richten hun kapitaal op platformbedrijven met gepatenteerde AI-synthesizers voor levende medicijnen, met torenhoge marges tot gevolg."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Regelgevende instanties worstelen met de veiligheid van zelfreplicerende medicijnen in het menselijk lichaam. Een onvoorziene mutatie in de AI-ontworpen gencircuits kan leiden tot systemische toxiciteit of oncontroleerbare groei van de bacteriële kolonies."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-27",
     "date": "2026-12-27",
     "tag": "Neuromorfe Biotech",
