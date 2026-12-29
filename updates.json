@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2026-12-29",
+    "date": "2026-12-29",
+    "tag": "Neuromorfe Bio-AI",
+    "title": "AI integreert menselijke hersenorganoïden in silicium chips voor hyper-efficiënte computing",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Traditionele datacenters verbruiken te veel energie voor generatieve AI en bereiken fysieke limieten. Biologische neurale netwerken lossen dit op, maar zijn extreem lastig te stabiliseren buiten een levend organisme."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Geavanceerde AI-algoritmen sturen micro-elektrische signalen naar gekweekte menselijke hersenorganoïden op een silicium chip. Hierdoor ontstaat 'wetware-computing', waarbij levende synapsen berekeningen uitvoeren met een fractie van het stroomverbruik."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Start-up Cortical Labs sloot recent miljoenencontracten af voor de commercialisering van bioprocessoren die visuele data verwerken via levende neuronale netwerken. Grote techfondsen stappen massaal in deze hybride hardware."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit doorbreekt de dominantie van traditionele GPU-fabrikanten en creëert een compleet nieuwe markt voor bio-hardware. Vroegtijdige biotech-start-ups met patenten op organoïde-interfaces worden overnamewatervallen voor Big Tech."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Naast extreme ethische discussies over bewustzijn kampen deze systemen met snelle celcel-degradatie. De commerciële levensduur van de biologische componenten is nog te kort voor grootschalige industriële toepassing."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-28",
     "date": "2026-12-28",
     "tag": "Synthetische Biologie",
