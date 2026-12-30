@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2026-12-30",
+    "date": "2026-12-30",
+    "tag": "Synthetische Biologie",
+    "title": "AI ontwerpt levende fotosynthetische micro-fabrieken in menselijk bloed",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Chronische zuurstoftekorten bij zware weefseltrauma's of ischemische beroertes zijn nauwelijks op te lossen met traditionele zuurstoftoediening. Transport via rode bloedcellen schiet vaak tekort op de meest kritieke, beschadigde locaties."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Generatieve AI ontwerpt synthetische, doorlichte algen-nanodeeltjes die in de bloedbaan circuleren. Deze micro-fabrieken gebruiken restlicht en infraroodstraling die door huid en weefsel dringt om lokaal zuurstof te produceren en direct af te geven."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Het biotechbedrijf HeliosBio AI sloot deze week een klinische partnership ter waarde van 240 miljoen dollar voor nanodeeltjes die acuut hersenweefsel van zuurstof voorzien tijdens een infarct."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit opent een compleet nieuwe markt in acute geneeskunde en trauma-zorg. Vroegkomende investeerders in AI-gedragen synthetische organellen zien hun waarderingen exponentieel stijgen nu de eerste menselijke trials starten."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Onvoorziene immuunreacties en het risico op ongecontroleerde proliferatie van synthetische micro-organismen in de bloedbaan blijven gigantische regelgevende en biologische hordes."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-29",
     "date": "2026-12-29",
     "tag": "Neuromorfe Bio-AI",
