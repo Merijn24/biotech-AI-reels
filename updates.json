@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2026-12-31",
+    "date": "2026-12-31",
+    "tag": "Neuromorfe Synthetis",
+    "title": "AI ontwerpt levende synaps-netwerken voor real-time bio-sensoren",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Traditionele medische sensoren degraderen snel in het menselijk lichaam en missen het vermogen om complexe biochemische signalen real-time te verwerken zonder gigantische batterijen."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "GenAI programmeert genetische circuits in levende neuronale netwerkkweekjes die autonoom neurotransmitters afgeven en zelfherstellend reageren op toxische bloedwaarden."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "BioSynapse Corp heeft zonet een strategische licentiedeal gesloten met Novartis voor implanteerbare bio-chips die continu auto-immuunziekten monitoren en lokaal doseren."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit ontwricht de markt voor traditionele in-vitrodiagnostiek en creëert een compleet nieuwe categorie 'Living Hardware' aandelen met astronomische marges."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Onvoorspelbare cellulaire mutaties en strenge FDA-eisen rondom levende implantaten kunnen klinische studies jarenlang vertragen en waarderingen doen kelderen."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-30",
     "date": "2026-12-30",
     "tag": "Synthetische Biologie",
