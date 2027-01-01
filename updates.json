@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2027-01-01",
+    "date": "2027-01-01",
+    "tag": "Neuromorfe Microbiome",
+    "title": "AI ontwerpt microbiële neurale netwerken in de darm voor directe stemmingstherapie",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Traditionele antidepressiva bereiken zelden de precieze neurotransmitter-locaties in het brein zonder zware systemische bijwerkingen. De farmaceutische industrie zocht al jaren naar een manier om medicatie direct in het lichaam te produceren op de plek waar de darm-hersenas begint."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Generatieve AI ontwerpt genetisch gemodificeerde darmbacteriën die samen een levend neuromorf netwerk vormen. Deze bacteriële kolonies reageren op elektrische signalen van de nervus vagus en synthetiseren nauwkeurig getacimeerde hoeveelheden dopamine en serotonine in real-time."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Het biotechbedrijf SynthoGut Therapeutics sloot deze week een licentiedeal ter waarde van 450 miljoen dollar met een groot farmaceutisch consortium. Hun AI-platform 'GutMatrix' brengt nu klinische trialfase II binnen voor behandelingsresistentstige depressies."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit doorbreekt de traditionele pillenmarkt en verschuift de waardering van biotechbedrijven naar 'Living Software'-modellen met abonnementsstructuren voor bacteriële updates. Vroege investeerders in synthetische microbiologie zien hun waarderingen exponentieel stijgen."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Regelgevende instanties zoals de FDA worstelen met de onvoorspelbaarheid van levende organismen in de menselijke spijsvertering. Een onvoorziene bacteriële mutatie kan leiden tot permanente overproductie van neurotransmitters met ernstige neurologische gevolgen."
+      }
+    ]
+  },
+  {
     "id": "reel-2026-12-31",
     "date": "2026-12-31",
     "tag": "Neuromorfe Synthetis",
