@@ -1,5 +1,38 @@
 [
   {
+    "id": "reel-2027-01-02",
+    "date": "2027-01-02",
+    "tag": "Neuro-Biotech",
+    "title": "AI ontwerpt levende myeline-herstellende nanobots voor MS",
+    "slides": [
+      {
+        "type": "hook",
+        "heading": "1. Het kernprobleem",
+        "text": "Multiple Sclerose vernietigt de myelineschede rond zenuwvezels, wat leidt tot onomkeerbare neurologische schade. Traditionele medicijnen remmen slechts het immuunsysteem, maar genezen de beschadigde isolatie van het centrale zenuwstelsel niet."
+      },
+      {
+        "type": "mechanism",
+        "heading": "2. Het mechanisme",
+        "text": "Generatieve AI ontwerpt hybride biologische nanobots, bestaande uit gemanipuleerde oligodendrocyten gekoppeld aan anorganische stuur-elementen. Deze levende entiteiten navigeren door de bloed-hersenbarrière en worden ter plaatse aangestuurd om myelineweefsel gericht te herbouwen."
+      },
+      {
+        "type": "example",
+        "heading": "3. Concreet voorbeeld",
+        "text": "Het biotechbedrijf SynthoMyelin pioniert met klinische trials waarin AI-gegenereerde celtherapiepatiënten binnen enkele weken aantoonbaar remyelinisatie vertonen. Hun platform combineert proteïne-design met autonome cellulaire navigatie in levend weefsel."
+      },
+      {
+        "type": "impact",
+        "heading": "4. Marktimpact",
+        "text": "Dit doorbreekt de miljardenmarkt voor symptoombestrijding en introduceert curatieve therapieën voor neurodegeneratie. Beleggers herwaarderen vroegefase neurologie-startups nu deze technologien de klinische fase met succes doorlopen."
+      },
+      {
+        "type": "risk",
+        "heading": "5. Het risico",
+        "text": "Onvoorziene immuunreacties of ongecontroleerde celdeling in de hersenen vormen een potentieel catastrofaal veiligheidsrisico. Strenge regelgeving kan de goedkeuringscycli drastisch vertragen ondanks veelbelovende preklinische data."
+      }
+    ]
+  },
+  {
     "id": "reel-2027-01-01",
     "date": "2027-01-01",
     "tag": "Neuromorfe Microbiome",
